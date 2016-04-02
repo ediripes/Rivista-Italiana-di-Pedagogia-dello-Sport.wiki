@@ -1,4 +1,4 @@
-Rivista-Italiana-di-Pedagogia-dello-Sport 
+Rivista Italiana di Pedagogia dello Sport 
 
 Obiettivi e scopi della rivista scientifica
 
